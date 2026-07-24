@@ -370,28 +370,20 @@ export default function ApplicantTable() {
             ))}
           </select>
 
-          {/* Experience */}
-          <select
-            value={experienceLevel}
-            onChange={(event) => {
-              setExperienceLevel(event.target.value);
-              setPage(1);
-            }}
-            className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200 outline-none transition focus:border-blue-500"
-          >
-            <option value="">
-              All experience
-            </option>
-
-            {experienceLevels.map((item) => (
-              <option
-                key={item}
-                value={item}
-              >
-                {item}
-              </option>
-            ))}
-          </select>
+          {/* Experience Level */}
+<select
+  value={experienceLevel}
+  onChange={(e) => {
+    setExperienceLevel(e.target.value);
+    setPage(1);
+  }}
+  className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200"
+>
+  <option value="">All experience levels</option>
+  <option value="beginner">Beginner</option>
+  <option value="intermediate">Intermediate</option>
+  <option value="advanced">Advanced</option>
+</select>
         </div>
 
         {/* Sorting */}
