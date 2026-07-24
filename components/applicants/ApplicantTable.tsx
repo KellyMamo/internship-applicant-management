@@ -316,26 +316,19 @@ export default function ApplicantTable() {
 
           {/* Status */}
           <select
-            value={status}
-            onChange={(event) => {
-              setStatus(event.target.value);
-              setPage(1);
-            }}
-            className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200 outline-none transition focus:border-blue-500"
-          >
-            <option value="">
-              All statuses
-            </option>
-
-            {statuses.map((item) => (
-              <option
-                key={item}
-                value={item}
-              >
-                {item}
-              </option>
-            ))}
-          </select>
+  value={status}
+  onChange={(e) => {
+    setStatus(e.target.value);
+    setPage(1);
+  }}
+  className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200"
+>
+  <option value="">All statuses</option>
+  <option value="pending">Pending</option>
+  <option value="shortlisted">Shortlisted</option>
+  <option value="accepted">Accepted</option>
+  <option value="rejected">Rejected</option>
+</select>
 
           {/* Track */}
           <select
