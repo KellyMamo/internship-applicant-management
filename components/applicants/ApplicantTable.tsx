@@ -388,38 +388,20 @@ export default function ApplicantTable() {
 
         {/* Sorting */}
         <div className="mt-3 flex">
-          <select
-            value={sortBy}
-            onChange={(event) => {
-              setSortBy(event.target.value);
-              setPage(1);
-            }}
-            className="h-10 rounded-l-xl border border-r-0 border-slate-700 bg-slate-950 px-4 text-sm text-slate-200 outline-none transition focus:border-blue-500"
-          >
-            <option value="applicationDate">
-              Application date
-            </option>
-
-            <option value="fullName">
-              Name
-            </option>
-
-            <option value="email">
-              Email
-            </option>
-
-            <option value="country">
-              Country
-            </option>
-
-            <option value="track">
-              Track
-            </option>
-
-            <option value="status">
-              Status
-            </option>
-          </select>
+         <select
+  value={sortBy}
+  onChange={(e) => {
+    setSortBy(e.target.value);
+    setPage(1);
+  }}
+  className="h-10 rounded-l-xl border border-r-0 border-slate-700 bg-slate-950 px-4 text-sm text-slate-200 outline-none"
+>
+  <option value="applicationDate">Application date</option>
+  <option value="fullName">Name</option>
+  <option value="email">Email</option>
+  <option value="status">Status</option>
+  <option value="track">Track</option>
+</select>
 
           <button
             type="button"
