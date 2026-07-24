@@ -275,9 +275,8 @@ const handleSaveNotes = async () => {
                 className="h-11 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 text-sm text-white outline-none focus:border-blue-500 disabled:opacity-60"
               >
                 <option value="pending">Pending</option>
-                <option value="reviewing">Reviewing</option>
+
                 <option value="shortlisted">Shortlisted</option>
-                <option value="interview">Interview</option>
                 <option value="accepted">Accepted</option>
                 <option value="rejected">Rejected</option>
               </select>
