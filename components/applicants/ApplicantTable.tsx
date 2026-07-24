@@ -330,28 +330,22 @@ export default function ApplicantTable() {
   <option value="rejected">Rejected</option>
 </select>
 
-          {/* Track */}
-          <select
-            value={track}
-            onChange={(event) => {
-              setTrack(event.target.value);
-              setPage(1);
-            }}
-            className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200 outline-none transition focus:border-blue-500"
-          >
-            <option value="">
-              All tracks
-            </option>
-
-            {tracks.map((item) => (
-              <option
-                key={item}
-                value={item}
-              >
-                {item}
-              </option>
-            ))}
-          </select>
+         {/* Track */}
+<select
+  value={track}
+  onChange={(e) => {
+    setTrack(e.target.value);
+    setPage(1);
+  }}
+  className="h-11 rounded-xl border border-slate-700 bg-slate-950 px-3 text-sm text-slate-200"
+>
+  <option value="">All tracks</option>
+  <option value="frontend">Frontend</option>
+  <option value="backend">Backend</option>
+  <option value="ui-ux">UI/UX</option>
+  <option value="data-analytics">Data Analytics</option>
+  <option value="mobile">Mobile</option>
+</select>
 
           {/* Country */}
           <select
