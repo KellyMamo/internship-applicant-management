@@ -87,8 +87,8 @@ export default function DashboardStats() {
       />
 
       <SummaryCard
-        title="Interview"
-        value={statuses.interview ?? 0}
+        title="Rejected"
+        value={statuses.rejected ?? 0}
       />
 
       <SummaryCard
